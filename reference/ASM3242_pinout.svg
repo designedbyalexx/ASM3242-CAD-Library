@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1500" viewBox="0 0 1500 1500" role="img" aria-labelledby="title desc">
+<title id="title">ASMedia ASM3242 reconstructed top-view pinout</title>
+<desc id="desc">All 89 pins numbered and labeled from reconstructed CSV; five pins without second-source net records marked with an asterisk.</desc>
+<rect width="1500" height="1500" fill="#fff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#152333">
+<text x="750" y="58" font-size="30" font-weight="bold" text-anchor="middle">ASMedia ASM3242 — QFN-88 + EP</text>
+<text x="750" y="87" font-size="17" text-anchor="middle">Top view · reconstructed PCB lands · experimental reference</text>
+<rect x="450" y="450" width="600" height="600" rx="8" fill="#e8edf2" stroke="#334155" stroke-width="2"/>
+<circle cx="470" cy="470" r="7" fill="#334155"/>
+<rect x="432.187" y="491.862" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 497.958)" fill="#b88a37"/>
+<text x="423.81" y="502.96" font-size="15" text-anchor="end">VDD105_1  1</text>
+<rect x="432.187" y="515.868" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 521.964)" fill="#b88a37"/>
+<text x="423.81" y="526.96" font-size="15" text-anchor="end">SMI#  2</text>
+<rect x="432.187" y="539.868" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 545.964)" fill="#b88a37"/>
+<text x="423.81" y="550.96" font-size="15" text-anchor="end">PECLKREQ#  3</text>
+<rect x="432.187" y="563.874" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 569.970)" fill="#b88a37"/>
+<text x="423.81" y="574.97" font-size="15" text-anchor="end">GND_1  4</text>
+<rect x="432.187" y="587.874" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 593.970)" fill="#b88a37"/>
+<text x="423.81" y="598.97" font-size="15" text-anchor="end">GND_2  5</text>
+<rect x="432.187" y="611.880" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 617.976)" fill="#b88a37"/>
+<text x="423.81" y="622.98" font-size="15" text-anchor="end">SPI_CLK  6</text>
+<rect x="432.187" y="635.880" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 641.976)" fill="#b88a37"/>
+<text x="423.81" y="646.98" font-size="15" text-anchor="end">SPI_DO  7</text>
+<rect x="432.187" y="659.886" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 665.982)" fill="#b88a37"/>
+<text x="423.81" y="670.98" font-size="15" text-anchor="end">SPI_CS#  8</text>
+<rect x="432.187" y="683.886" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 689.982)" fill="#b88a37"/>
+<text x="423.81" y="694.98" font-size="15" text-anchor="end">SPI_DI  9</text>
+<rect x="432.187" y="707.892" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 713.988)" fill="#b88a37"/>
+<text x="423.81" y="718.99" font-size="15" text-anchor="end">VCCH_VCC33  10</text>
+<rect x="432.187" y="731.892" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 737.988)" fill="#b88a37"/>
+<text x="423.81" y="742.99" font-size="15" text-anchor="end">VDD105_2  11</text>
+<rect x="432.187" y="755.898" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 761.994)" fill="#b88a37"/>
+<text x="423.81" y="766.99" font-size="15" text-anchor="end">GND_3  12</text>
+<rect x="432.187" y="779.898" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 785.994)" fill="#b88a37"/>
+<text x="423.81" y="790.99" font-size="15" text-anchor="end">GND_4  13</text>
+<rect x="432.187" y="803.904" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 810.000)" fill="#b88a37"/>
+<text x="423.81" y="815.00" font-size="15" text-anchor="end">PORST#  14</text>
+<rect x="432.187" y="827.904" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 834.000)" fill="#b88a37"/>
+<text x="423.81" y="839.00" font-size="15" text-anchor="end">UART_RX  15</text>
+<rect x="432.187" y="851.910" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 858.006)" fill="#b88a37"/>
+<text x="423.81" y="863.01" font-size="15" text-anchor="end">UART_TX  16</text>
+<rect x="432.187" y="875.910" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 882.006)" fill="#b88a37"/>
+<text x="423.81" y="887.01" font-size="15" text-anchor="end">GPIO0*  17</text>
+<rect x="432.187" y="899.916" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 906.012)" fill="#b88a37"/>
+<text x="423.81" y="911.01" font-size="15" text-anchor="end">GPIO1*  18</text>
+<rect x="432.187" y="923.916" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 930.012)" fill="#b88a37"/>
+<text x="423.81" y="935.01" font-size="15" text-anchor="end">GPIO2*  19</text>
+<rect x="432.187" y="947.922" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 954.018)" fill="#b88a37"/>
+<text x="423.81" y="959.02" font-size="15" text-anchor="end">VDD105_3  20</text>
+<rect x="432.187" y="971.922" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 978.018)" fill="#b88a37"/>
+<text x="423.81" y="983.02" font-size="15" text-anchor="end">VCCHSUSIN  21</text>
+<rect x="432.187" y="995.928" width="47.244" height="12.192" rx="6.096" transform="rotate(0 455.809 1002.024)" fill="#b88a37"/>
+<text x="423.81" y="1007.02" font-size="15" text-anchor="end">VDDSUSO  22</text>
+<rect x="474.354" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 497.976 1044.191)" fill="#b88a37"/>
+<text transform="translate(492.98 1076.19) rotate(90)" font-size="15">23  VCCHSUS_VSUS33_1</text>
+<rect x="498.360" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 521.982 1044.191)" fill="#b88a37"/>
+<text transform="translate(516.98 1076.19) rotate(90)" font-size="15">24  UDP</text>
+<rect x="522.360" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 545.982 1044.191)" fill="#b88a37"/>
+<text transform="translate(540.98 1076.19) rotate(90)" font-size="15">25  UDM</text>
+<rect x="546.366" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 569.988 1044.191)" fill="#b88a37"/>
+<text transform="translate(564.99 1076.19) rotate(90)" font-size="15">26  VCCL_VCC25U_1</text>
+<rect x="570.366" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 593.988 1044.191)" fill="#b88a37"/>
+<text transform="translate(588.99 1076.19) rotate(90)" font-size="15">27  VDDSUS_VSUS105_1</text>
+<rect x="594.372" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 617.994 1044.191)" fill="#b88a37"/>
+<text transform="translate(612.99 1076.19) rotate(90)" font-size="15">28  VDDSUS_VSUS105_2</text>
+<rect x="618.372" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 641.994 1044.191)" fill="#b88a37"/>
+<text transform="translate(636.99 1076.19) rotate(90)" font-size="15">29  PE_WAKE#</text>
+<rect x="642.378" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 666.000 1044.191)" fill="#b88a37"/>
+<text transform="translate(661.00 1076.19) rotate(90)" font-size="15">30  PRON</text>
+<rect x="666.378" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 690.000 1044.191)" fill="#b88a37"/>
+<text transform="translate(685.00 1076.19) rotate(90)" font-size="15">31  GND_5</text>
+<rect x="690.384" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 714.006 1044.191)" fill="#b88a37"/>
+<text transform="translate(709.01 1076.19) rotate(90)" font-size="15">32  VCCHSUS_VSUS33_2</text>
+<rect x="714.384" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 738.006 1044.191)" fill="#b88a37"/>
+<text transform="translate(733.01 1076.19) rotate(90)" font-size="15">33  OCI_#</text>
+<rect x="738.390" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 762.012 1044.191)" fill="#b88a37"/>
+<text transform="translate(757.01 1076.19) rotate(90)" font-size="15">34  GND_6</text>
+<rect x="762.390" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 786.012 1044.191)" fill="#b88a37"/>
+<text transform="translate(781.01 1076.19) rotate(90)" font-size="15">35  PE_RST#</text>
+<rect x="786.396" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 810.018 1044.191)" fill="#b88a37"/>
+<text transform="translate(805.02 1076.19) rotate(90)" font-size="15">36  TEST_EN</text>
+<rect x="810.396" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 834.018 1044.191)" fill="#b88a37"/>
+<text transform="translate(829.02 1076.19) rotate(90)" font-size="15">37  GPIO3</text>
+<rect x="834.402" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 858.024 1044.191)" fill="#b88a37"/>
+<text transform="translate(853.02 1076.19) rotate(90)" font-size="15">38  GPIO4</text>
+<rect x="858.402" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 882.024 1044.191)" fill="#b88a37"/>
+<text transform="translate(877.02 1076.19) rotate(90)" font-size="15">39  GPIO5</text>
+<rect x="882.408" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 906.030 1044.191)" fill="#b88a37"/>
+<text transform="translate(901.03 1076.19) rotate(90)" font-size="15">40  VDD105_4</text>
+<rect x="906.408" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 930.030 1044.191)" fill="#b88a37"/>
+<text transform="translate(925.03 1076.19) rotate(90)" font-size="15">41  GND_7</text>
+<rect x="930.414" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 954.036 1044.191)" fill="#b88a37"/>
+<text transform="translate(949.04 1076.19) rotate(90)" font-size="15">42  VCCH_VCC33_2</text>
+<rect x="954.414" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 978.036 1044.191)" fill="#b88a37"/>
+<text transform="translate(973.04 1076.19) rotate(90)" font-size="15">43  GPIO6*</text>
+<rect x="978.420" y="1038.095" width="47.244" height="12.192" rx="6.096" transform="rotate(90 1002.042 1044.191)" fill="#b88a37"/>
+<text transform="translate(997.04 1076.19) rotate(90)" font-size="15">44  GPIO7*</text>
+<rect x="1020.569" y="995.928" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 1002.024)" fill="#b88a37"/>
+<text x="1076.19" y="1007.02" font-size="15">45  VDD105_5</text>
+<rect x="1020.569" y="971.922" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 978.018)" fill="#b88a37"/>
+<text x="1076.19" y="983.02" font-size="15">46  VDDSUS_VSUS105_3</text>
+<rect x="1020.569" y="947.922" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 954.018)" fill="#b88a37"/>
+<text x="1076.19" y="959.02" font-size="15">47  VDD105U_1</text>
+<rect x="1020.569" y="923.916" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 930.012)" fill="#b88a37"/>
+<text x="1076.19" y="935.01" font-size="15">48  URXP0</text>
+<rect x="1020.569" y="899.916" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 906.012)" fill="#b88a37"/>
+<text x="1076.19" y="911.01" font-size="15">49  URXN0</text>
+<rect x="1020.569" y="875.910" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 882.006)" fill="#b88a37"/>
+<text x="1076.19" y="887.01" font-size="15">50  VCCLU_VCC25U_2</text>
+<rect x="1020.569" y="851.910" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 858.006)" fill="#b88a37"/>
+<text x="1076.19" y="863.01" font-size="15">51  UTXP0</text>
+<rect x="1020.569" y="827.904" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 834.000)" fill="#b88a37"/>
+<text x="1076.19" y="839.00" font-size="15">52  UTXN0</text>
+<rect x="1020.569" y="803.904" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 810.000)" fill="#b88a37"/>
+<text x="1076.19" y="815.00" font-size="15">53  VDD105U_2</text>
+<rect x="1020.569" y="779.898" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 785.994)" fill="#b88a37"/>
+<text x="1076.19" y="790.99" font-size="15">54  UTXN1</text>
+<rect x="1020.569" y="755.898" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 761.994)" fill="#b88a37"/>
+<text x="1076.19" y="766.99" font-size="15">55  UTXP1</text>
+<rect x="1020.569" y="731.892" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 737.988)" fill="#b88a37"/>
+<text x="1076.19" y="742.99" font-size="15">56  VCCLU_VCC25U_3</text>
+<rect x="1020.569" y="707.892" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 713.988)" fill="#b88a37"/>
+<text x="1076.19" y="718.99" font-size="15">57  URXN1</text>
+<rect x="1020.569" y="683.886" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 689.982)" fill="#b88a37"/>
+<text x="1076.19" y="694.98" font-size="15">58  URXP1</text>
+<rect x="1020.569" y="659.886" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 665.982)" fill="#b88a37"/>
+<text x="1076.19" y="670.98" font-size="15">59  VDD105U_3</text>
+<rect x="1020.569" y="635.880" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 641.976)" fill="#b88a37"/>
+<text x="1076.19" y="646.98" font-size="15">60  REXT</text>
+<rect x="1020.569" y="611.880" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 617.976)" fill="#b88a37"/>
+<text x="1076.19" y="622.98" font-size="15">61  VCCLCK_VCC25CK</text>
+<rect x="1020.569" y="587.874" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 593.970)" fill="#b88a37"/>
+<text x="1076.19" y="598.97" font-size="15">62  XI</text>
+<rect x="1020.569" y="563.874" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 569.970)" fill="#b88a37"/>
+<text x="1076.19" y="574.97" font-size="15">63  XO</text>
+<rect x="1020.569" y="539.868" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 545.964)" fill="#b88a37"/>
+<text x="1076.19" y="550.96" font-size="15">64  PECLKP</text>
+<rect x="1020.569" y="515.868" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 521.964)" fill="#b88a37"/>
+<text x="1076.19" y="526.96" font-size="15">65  PECLKN</text>
+<rect x="1020.569" y="491.862" width="47.244" height="12.192" rx="6.096" transform="rotate(0 1044.191 497.958)" fill="#b88a37"/>
+<text x="1076.19" y="502.96" font-size="15">66  VDD105_6</text>
+<rect x="978.420" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 1002.042 455.809)" fill="#b88a37"/>
+<text transform="translate(1007.04 423.81) rotate(-90)" font-size="15">67  PERX0P</text>
+<rect x="954.414" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 978.036 455.809)" fill="#b88a37"/>
+<text transform="translate(983.04 423.81) rotate(-90)" font-size="15">68  PERX0N</text>
+<rect x="930.414" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 954.036 455.809)" fill="#b88a37"/>
+<text transform="translate(959.04 423.81) rotate(-90)" font-size="15">69  VCCLP_VCC25P_2</text>
+<rect x="906.408" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 930.030 455.809)" fill="#b88a37"/>
+<text transform="translate(935.03 423.81) rotate(-90)" font-size="15">70  PETX0P</text>
+<rect x="882.408" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 906.030 455.809)" fill="#b88a37"/>
+<text transform="translate(911.03 423.81) rotate(-90)" font-size="15">71  PETX0N</text>
+<rect x="858.402" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 882.024 455.809)" fill="#b88a37"/>
+<text transform="translate(887.02 423.81) rotate(-90)" font-size="15">72  VDD105P_1</text>
+<rect x="834.402" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 858.024 455.809)" fill="#b88a37"/>
+<text transform="translate(863.02 423.81) rotate(-90)" font-size="15">73  PETX1P</text>
+<rect x="810.396" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 834.018 455.809)" fill="#b88a37"/>
+<text transform="translate(839.02 423.81) rotate(-90)" font-size="15">74  PETX1N</text>
+<rect x="786.396" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 810.018 455.809)" fill="#b88a37"/>
+<text transform="translate(815.02 423.81) rotate(-90)" font-size="15">75  VCCLP_VCC25P_3</text>
+<rect x="762.390" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 786.012 455.809)" fill="#b88a37"/>
+<text transform="translate(791.01 423.81) rotate(-90)" font-size="15">76  PERX1P</text>
+<rect x="738.390" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 762.012 455.809)" fill="#b88a37"/>
+<text transform="translate(767.01 423.81) rotate(-90)" font-size="15">77  PERX1N</text>
+<rect x="714.384" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 738.006 455.809)" fill="#b88a37"/>
+<text transform="translate(743.01 423.81) rotate(-90)" font-size="15">78  PERX2P</text>
+<rect x="690.384" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 714.006 455.809)" fill="#b88a37"/>
+<text transform="translate(719.01 423.81) rotate(-90)" font-size="15">79  PERX2N</text>
+<rect x="666.378" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 690.000 455.809)" fill="#b88a37"/>
+<text transform="translate(695.00 423.81) rotate(-90)" font-size="15">80  VCCLP_VCC25P_4</text>
+<rect x="642.378" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 666.000 455.809)" fill="#b88a37"/>
+<text transform="translate(671.00 423.81) rotate(-90)" font-size="15">81  PETX2P</text>
+<rect x="618.372" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 641.994 455.809)" fill="#b88a37"/>
+<text transform="translate(646.99 423.81) rotate(-90)" font-size="15">82  PETX2N</text>
+<rect x="594.372" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 617.994 455.809)" fill="#b88a37"/>
+<text transform="translate(622.99 423.81) rotate(-90)" font-size="15">83  VDD105P_2</text>
+<rect x="570.366" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 593.988 455.809)" fill="#b88a37"/>
+<text transform="translate(598.99 423.81) rotate(-90)" font-size="15">84  PETX3P</text>
+<rect x="546.366" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 569.988 455.809)" fill="#b88a37"/>
+<text transform="translate(574.99 423.81) rotate(-90)" font-size="15">85  PETX3N</text>
+<rect x="522.360" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 545.982 455.809)" fill="#b88a37"/>
+<text transform="translate(550.98 423.81) rotate(-90)" font-size="15">86  VCCLP_VCC25P_5</text>
+<rect x="498.360" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 521.982 455.809)" fill="#b88a37"/>
+<text transform="translate(526.98 423.81) rotate(-90)" font-size="15">87  PERX3P</text>
+<rect x="474.354" y="449.713" width="47.244" height="12.192" rx="6.096" transform="rotate(90 497.976 455.809)" fill="#b88a37"/>
+<text transform="translate(502.98 423.81) rotate(-90)" font-size="15">88  PERX3N</text>
+<rect x="587.694" y="587.694" width="324.612" height="324.612" rx="0.000" transform="rotate(0 750.000 750.000)" fill="#b88a37"/>
+<text x="750" y="724" font-size="28" font-weight="bold" text-anchor="middle">89 · GND</text>
+<text x="750" y="756" font-size="18" text-anchor="middle">Exposed copper pad</text>
+<text x="750" y="784" font-size="18" text-anchor="middle">5.4102 × 5.4102 mm</text>
+<text x="750" y="1420" font-size="16" text-anchor="middle">* No MSI net record; not a manufacturer NC designation.</text>
+<text x="750" y="1446" font-size="16" text-anchor="middle">Pin names from Clevo U39; land geometry from MSI U21. Not qualified for fabrication.</text>
+</g></svg>
